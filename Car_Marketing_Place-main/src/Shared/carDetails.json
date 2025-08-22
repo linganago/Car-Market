@@ -1,0 +1,195 @@
+{
+    "carDetails": [
+      {
+        "label": "Make",
+        "name": "make",
+        "fieldType": "dropdown",
+        "required": true,
+        "options": [
+          "Toyota",
+          "Honda",
+          "Ford",
+          "Chevrolet",
+          "Nissan",
+          "BMW",
+          "Mercedes-Benz",
+          "Audi",
+          "Tesla",
+          "Volkswagen",
+          "Hyundai",
+          "Kia",
+          "Lexus",
+          "Subaru",
+          "Mazda",
+          "Jeep",
+          "Dodge",
+          "Ram",
+          "GMC",
+          "Volvo",
+          "Land Rover",
+          "Jaguar",
+          "Porsche",
+          "Fiat",
+          "Alfa Romeo",
+          "Mitsubishi",
+          "Infiniti",
+          "Acura",
+          "Mini",
+          "Buick",
+          "Cadillac",
+          "Chrysler",
+          "Lincoln",
+          "Maserati",
+          "Bentley",
+          "Rolls-Royce",
+          "Aston Martin",
+          "Ferrari",
+          "Lamborghini",
+          "McLaren",
+          "Pagani",
+          "Bugatti"
+        ],
+        "column": 1,
+        "icon": "FaIndustry"
+      },
+      {
+        "label": "Vehicle Model",
+        "name": "vehicleModel",
+        "fieldType": "text",
+        "required": true,
+        "column": 1,
+        "icon": "car-sport"
+      },
+      {
+        "label": "Fuel Type",
+        "name": "fuelType",
+        "fieldType": "text",
+        "required": true,
+        "column": 1,
+        "icon": "gas-pump"
+      },
+      {
+        "label": "Transmission Type",
+        "name": "transmission",
+        "fieldType": "dropdown",
+        "required": true,
+        "column": 1,
+        "icon": "cogs",
+        "options": ["Automatic", "Manual", "Semi-Automatic", "CVT"]
+      },
+      {
+        "label": "Price (in USD)",
+        "name": "price",
+        "fieldType": "number",
+        "required": true,
+        "column": 2,
+        "icon": "money-bill"
+      },
+      {
+        "label": "Mileage",
+        "name": "mileage",
+        "fieldType": "number",
+        "required": true,
+        "column": 2,
+        "icon": "tachometer"
+      },
+      {
+        "label": "Year of Manufacture",
+        "name": "year",
+        "fieldType": "number",
+        "required": true,
+        "column": 2,
+        "icon": "calendar-alt"
+      },
+      {
+        "label": "Exterior Color",
+        "name": "color",
+        "fieldType": "text",
+        "required": false,
+        "column": 1,
+        "icon": "palette"
+      },
+      {
+        "label": "Number of Doors",
+        "name": "doors",
+        "fieldType": "dropdown",
+        "required": false,
+        "column": 1,
+        "icon": "door-open",
+        "options": ["2", "3", "4", "5"]
+      },
+      {
+        "label": "Seating Capacity",
+        "name": "seats",
+        "fieldType": "dropdown",
+        "required": false,
+        "column": 1,
+        "icon": "users",
+        "options": ["2", "4", "5", "7", "8"]
+      },
+      {
+        "label": "category",
+        "name": "Category",
+        "fieldType": "dropdown",
+        "required": false,
+        "column": 1,
+        "icon": "users",
+        "options": ["SUV", "Sedan", "Hatchback", "Electric", "Convertible" ,"Hybrid","Coupe","Van","Truck"]
+      },
+      {
+        "label": "Vehicle Description",
+        "name": "description",
+        "fieldType": "textarea",
+        "required": false,
+        "column": 2,
+        "icon": "clipboard"
+      }
+      ,
+      {
+        "label": "Condition",
+        "name": "condition",
+        "fieldType": "dropdown",
+        "required": true,
+        "options": ["New", "Used", "Certified Pre-Owned"],
+        "column": 1,
+        "icon": "FaCheckCircle"
+      },
+      
+     
+      {
+        "label": "Original Price",
+        "name": "originalPrice",
+        "fieldType": "text",
+        "column": 1,
+        "icon": "FaDollarSign"
+      },
+      {
+        "label": "Selling Price",
+        "name": "sellingPrice",
+        "fieldType": "text",
+        "required": true,
+        "column": 1,
+        "icon": "FaMoneyBillAlt"
+      },
+      {
+        "label": "Offer Type",
+        "name": "offerType",
+        "fieldType": "dropdown",
+        "options": ["Buy", "Hot Offer", "Sell", "Urgent"],
+        "column": 2,
+        "icon": "FaTags"
+      },
+      {
+        "label": "Drive Type",
+        "name": "driveType",
+        "fieldType": "dropdown",
+        "options": ["FWD", "RWD", "AWD", "4WD"],
+        "required": true,
+        "column": 1,
+        "icon": "FaRoad"
+      }
+    
+    ]
+  }
+  
+  
